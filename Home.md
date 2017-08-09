@@ -1,8 +1,6 @@
 Welcome to the AvsZ wiki!
 
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-1.jpg)
-
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-1.jpg" width="130" ></a> 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-1.jpg" width="500" ></a> 
 
 # Robots luchadores
 
