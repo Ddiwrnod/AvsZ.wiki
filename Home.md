@@ -10,4 +10,4 @@ Dos robots teleoperados combaten con sus armas entre sí en un recinto cerrado l
 
 Los robots serán operados con un control remoto bluetooth, y se podrá tener acceso en vivo de lo que está viendo nuestro robot
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-2.jpg" width="400" ></a> 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-2.jpg" width="700" ></a> 
