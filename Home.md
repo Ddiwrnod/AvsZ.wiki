@@ -1,5 +1,7 @@
 Welcome to the AvsZ wiki!
 
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-1.jpg)
+
 # Robots luchadores
 
 Dos robots teleoperados combaten con sus armas entre sí en un recinto cerrado luchando por ser el robot más fuerte y rápido. La pericia de sus jugadores, su rapidez mental y sus estrategias serán claves para decidir quien será el vencedor.
@@ -8,7 +10,7 @@ Dos robots teleoperados combaten con sus armas entre sí en un recinto cerrado l
 
 Los robots serán operados con un control remoto bluetooth, y se podrá tener acceso en vivo de lo que está viendo nuestro robot
 
-![](http://www.wiits-aqa.com/wp-content/uploads/2015/03/pH-ok1.png)
+
 
 
 
