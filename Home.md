@@ -2,6 +2,8 @@ Welcome to the AvsZ wiki!
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-1.jpg)
 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-1.jpg" width="130" ></a> 
+
 # Robots luchadores
 
 Dos robots teleoperados combaten con sus armas entre sí en un recinto cerrado luchando por ser el robot más fuerte y rápido. La pericia de sus jugadores, su rapidez mental y sus estrategias serán claves para decidir quien será el vencedor.
@@ -19,6 +21,8 @@ La robótica aplicada en el campo de El módulo de medición de pH sensa continu
 ## ¿Por qué es importante medir el nivel de pH de su acuario?
 
 ![](http://www.wiits-aqa.com/wp-content/uploads/2015/03/pH-ok1.png)
+
+
 
 Debido a que un alto nivel de acidez o alcalinidad del agua provocaría graves daños a plantas y peces e incluso podría ocasionarles la muerte, realizar un monitoreo del nivel de pH del agua es de vital importancia. 
 
