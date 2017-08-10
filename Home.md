@@ -43,7 +43,20 @@ Para la visión de robot se utilizaran dos cámaras con el fin de añadir algori
 ## Sistema de ataque y defensa
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="200" ></a> 
-El movimiento de los brazos se hará mediante la conversión de energía eléctrica en mecánica, se usaran motores que activen movimientos físicos en los brazos del robot
+El movimiento de los brazos se hará mediante la conversión de energía eléctrica en mecánica, se usaran motores que activen movimientos físicos en los brazos del robot. El ataque será con el movimiento de una espada en dirección frontal, la defensa moverá un escudo cubriendo las "zonas vulnerables" del robot.
+
+## Sistema de medición de daños
+
+La medición de daños se hará usando sensores en las llamadas "zonas vulnerables" y en el escudo, se proponen actualmente 2 opciones de sensores para esta función:
+
+###Sensor de efecto hall:
+<a href="url"><img src="http://img.directindustry.es/images_di/photo-g/7340-4923359.jpg" align="left" width="20" ></a>
+Las armas tendrían imanes en las puntas, lo que modificaría el campo magnético en los sensores, logrando así una medición del daño al robot
+
+###Sensor piezoeléctrico 
+
+<a href="url"><img src="http://www.velleman.eu/images/products/19/tv4.jpg" align="left" width="20" ></a>
+Con cada golpe se generarían leves variaciones de tensión, lo que permitiría medir el daño al robot
 
 
  
