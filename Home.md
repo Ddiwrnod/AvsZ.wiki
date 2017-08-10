@@ -8,6 +8,34 @@ Dos robots teleoperados combaten con sus armas entre sí en un recinto cerrado l
 
 ## Operación de los robots
 
-Los robots serán operados con un control remoto bluetooth, y se podrá tener acceso en vivo de lo que está viendo nuestro robot
+Los robots serán operados con un control remoto, y se podrá tener acceso en vivo de lo que está viendo nuestro robot, mediante sus camaras se podrá ver las zonas débiles del robot contrincante y la vida que 
+queda en el robot propio, contará con un sistema de protección y un sistema de ataque, y se moverá mediante 
+un sistema de orugas o Tri-track. 
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-2.jpg" width="700" ></a> 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-2.jpg" width="700" ></a>
+
+## Esquema general del Robot.
+
+Las principales partes con las que contará el robot serán:
+
+* Procesamiento: Las piezas del proyecto se unirán gracias a la Omega2+.  
+* Visión de robot: Será controlado por dos camaras o por una cámara y un sensor infrarrojo, por medio de ellas se obtendrá una visión de la máquina.
+* Ataque y defensa: Se controlará por medio de dos brazos mecánicos.
+* Movimientos: Mediante un sistema de orugas se podrá mover el robot.
+* Zonas debiles: Mediante golpes o detecciones en sensores piezo-eléctricos, el robot perderá vida, hasta 
+llegar a apagarse.
+* Control: Mediante la aplicabilidad Wifi de la Omega2+ o un dispositivo Bluetooth, se podrá tener una interfaz en un computador o dispositivo móvil y poder controlar el robot.  
+
+
+
+## ** Procesamiento.**
+
+Se utilizará la Omega2+, la cual tendrá cómo función el control de los motores que controlarán el movimiento y los brazos mecánicos del robot, la recepción de ordenes por parte del mando, la recepción y envio de las señales dadas por los sensores piezo-electricos y el envio de los datos para el procesamiento de la imagen del enemigo.
+
+
+## ** Visión de Robot.**
+
+Para la visión de robot se utilizaran dos cámaras con el fin de añadir algoritmos para detectar profundidar y detectar formas específicas que constituirian las zonas débiles del robot contrincante, con el fin de que el usuario sepa cuando y donde atacar, o poder defenderse de forma efectiva. Para ello se piensa enviar nubes de puntos mediante la Omega2+ y realizar el procesamiento de los mismos en una interfaz aparte en un computador o dispositivo Android.
+
+
+ 
