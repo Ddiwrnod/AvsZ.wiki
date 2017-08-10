@@ -30,13 +30,13 @@ llegar a apagarse.
 
 ##  Procesamiento.
 
-Se utilizará la Omega2+, la cual tendrá cómo función el control de los motores que controlarán el movimiento y los brazos mecánicos del robot, la recepción de ordenes por parte del mando, la recepción y envio de las señales dadas por los sensores piezo-electricos y el envio de los datos para el procesamiento de la imagen del enemigo.
+Se utilizará la Omega2+, la cual tendrá cómo función el control de los motores que controlarán el movimiento y los brazos mecánicos del robot, la recepción de ordenes por parte del mando, la recepción y envío de las señales dadas por los sensores piezo-eléctricos y el envío de los datos para el procesamiento de la imagen del enemigo.
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%207.20.29%20PM.jpeg" ></a>
 
 ##  Visión de Robot.
 
-Para la visión de robot se utilizaran dos cámaras con el fin de añadir algoritmos para detectar profundidar y detectar formas específicas que constituirian las zonas débiles del robot contrincante, con el fin de que el usuario sepa cuando y donde atacar, o poder defenderse de forma efectiva. Para ello se piensa enviar nubes de puntos mediante la Omega2+ y realizar el procesamiento de los mismos en una interfaz aparte en un computador o dispositivo Android.
+Para la visión de robot se utilizarán dos cámaras con el fin de añadir algoritmos para detectar profundidad y detectar formas específicas que constituirán las zonas débiles del robot contrincante, con el fin de que el usuario sepa cuando y donde atacar, o poder defenderse de forma efectiva. Para ello se piensa enviar nubes de puntos mediante la Omega2+ y realizar el procesamiento de los mismos en una interfaz aparte en un computador o dispositivo Android.
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%207.31.03%20PM.jpeg" ></a>
 
@@ -44,23 +44,20 @@ Para la visión de robot se utilizaran dos cámaras con el fin de añadir algori
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="200" ></a> 
 El movimiento de los brazos se hará mediante la conversión de energía eléctrica en mecánica, se usaran motores que activen movimientos físicos en los brazos del robot. El ataque será con el movimiento de una espada en dirección frontal, la defensa moverá un escudo cubriendo las "zonas vulnerables" del robot.
-Los golpes directos a las zonas vulnerables afectarán la vida del robot, la cual irá disminuyendo dependiendo de este factor; el ganador será el robot que logra agotar la vida de su oponente.  
+Los golpes directos a las zonas vulnerables afectarán la vida del robot, la cual irá disminuyendo dependiendo de este factor; el ganador será el robot que logre agotar la vida de su oponente.  
 
-El sistema para cuantificar los daños se explica a continuación
-
-
-
-## Sistema de medición de daños
-
-La medición de daños se hará usando sensores en las llamadas "zonas vulnerables" y en el escudo, se proponen actualmente 2 opciones de sensores para esta función:
+El sistema para cuantificar los daños se hará usando sensores en las llamadas "zonas vulnerables" y en el escudo, para esto se proponen 2 opciones de sensores:
 
 ### Sensor de efecto hall:
 <a href="url"><img src="http://img.directindustry.es/images_di/photo-g/7340-4923359.jpg" align="left" width="50" ></a>
-Las armas tendrían imanes en las puntas, lo que modificaría el campo magnético en los sensores, logrando así una medición del daño al robot  
+Las armas tendrían imanes en las puntas, lo que modificaría el campo magnético en los sensores, logrando así una medición del daño al robot.
 
 
 ### Sensor piezoeléctrico 
 
 <a href="url"><img src="http://www.velleman.eu/images/products/19/tv4.jpg" align="left" width="60" ></a>
-Con cada golpe se generarían leves variaciones de tensión, lo que permitiría medir el daño al robot
+Con cada golpe se generarían leves variaciones de tensión, lo que permitiría medir el daño al robot.
+
+## Desplazamiento
+
  
