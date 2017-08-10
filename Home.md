@@ -28,14 +28,17 @@ llegar a apagarse.
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%206.47.53%20PM.jpeg" ></a> 
 
-## ** Procesamiento.**
+##  Procesamiento.
 
 Se utilizará la Omega2+, la cual tendrá cómo función el control de los motores que controlarán el movimiento y los brazos mecánicos del robot, la recepción de ordenes por parte del mando, la recepción y envio de las señales dadas por los sensores piezo-electricos y el envio de los datos para el procesamiento de la imagen del enemigo.
 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%207.20.29%20PM.jpeg" ></a>
 
-## ** Visión de Robot.**
+##  Visión de Robot.
 
 Para la visión de robot se utilizaran dos cámaras con el fin de añadir algoritmos para detectar profundidar y detectar formas específicas que constituirian las zonas débiles del robot contrincante, con el fin de que el usuario sepa cuando y donde atacar, o poder defenderse de forma efectiva. Para ello se piensa enviar nubes de puntos mediante la Omega2+ y realizar el procesamiento de los mismos en una interfaz aparte en un computador o dispositivo Android.
+
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%207.31.03%20PM.jpeg" ></a>
 
 
  
