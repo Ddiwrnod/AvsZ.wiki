@@ -32,7 +32,7 @@ llegar a apagarse.
 
 Se utilizará la Omega2+, la cual tendrá cómo función el control de los motores que controlarán el movimiento y los brazos mecánicos del robot, la recepción de ordenes por parte del mando, la recepción y envío de las señales dadas por los sensores piezo-eléctricos y el envío de los datos para el procesamiento de la imagen del enemigo.
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%207.20.29%20PM.jpeg" width="200" ></a>
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%207.20.29%20PM.jpeg" width="400" ></a>
 
 ##  Visión de Robot.
 
@@ -49,15 +49,15 @@ Los golpes directos a las zonas vulnerables afectarán la vida del robot, la cua
 El sistema para cuantificar los daños se hará usando sensores en las llamadas "zonas vulnerables" y en el escudo, para esto se proponen 2 opciones de sensores:
 
 ### Sensor de efecto hall:
-<a href="url"><img src="http://img.directindustry.es/images_di/photo-g/7340-4923359.jpg" align="left" width="50" ></a>
+<a href="url"><img src="http://img.directindustry.es/images_di/photo-g/7340-4923359.jpg" align="left" width="70" ></a>
 Las armas tendrían imanes en las puntas, lo que modificaría el campo magnético en los sensores, logrando así una medición del daño al robot.
 
 
 ### Sensor piezoeléctrico 
 
-<a href="url"><img src="http://www.velleman.eu/images/products/19/tv4.jpg" align="left" width="60" ></a>
+<a href="url"><img src="http://www.velleman.eu/images/products/19/tv4.jpg" align="left" width="80" ></a>
 Con cada golpe se generarían leves variaciones de tensión, lo que permitiría medir el daño al robot.
 
 ## Desplazamiento
 
-<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" width="200" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga impreso en 3D, el cual permite mayor tracción y estabilidad.
+<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga impreso en 3D, el cual permite mayor tracción y estabilidad.
