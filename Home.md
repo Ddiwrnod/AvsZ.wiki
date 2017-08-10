@@ -32,7 +32,7 @@ llegar a apagarse.
 
 Se utilizará la Omega2+, la cual tendrá cómo función el control de los motores que controlarán el movimiento y los brazos mecánicos del robot, la recepción de ordenes por parte del mando, la recepción y envío de las señales dadas por los sensores piezo-eléctricos y el envío de los datos para el procesamiento de la imagen del enemigo.
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%207.20.29%20PM.jpeg" ></a>
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%207.20.29%20PM.jpeg" width="200" ></a>
 
 ##  Visión de Robot.
 
@@ -42,7 +42,7 @@ Para la visión de robot se utilizarán dos cámaras con el fin de añadir algor
 
 ## Sistema de ataque y defensa
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="200" ></a> 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="300" ></a> 
 El movimiento de los brazos se hará mediante la conversión de energía eléctrica en mecánica, se usaran motores que activen movimientos físicos en los brazos del robot. El ataque será con el movimiento de una espada en dirección frontal, la defensa moverá un escudo cubriendo las "zonas vulnerables" del robot.
 Los golpes directos a las zonas vulnerables afectarán la vida del robot, la cual irá disminuyendo dependiendo de este factor; el ganador será el robot que logre agotar la vida de su oponente.  
 
@@ -60,4 +60,4 @@ Con cada golpe se generarían leves variaciones de tensión, lo que permitiría 
 
 ## Desplazamiento
 
-<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" width="400" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga impreso en 3D, el cual permite mayor tracción y estabilidad.
+<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" width="200" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga impreso en 3D, el cual permite mayor tracción y estabilidad.
