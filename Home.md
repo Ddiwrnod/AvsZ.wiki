@@ -26,7 +26,7 @@ Las principales partes con las que contará el robot serán:
 llegar a apagarse.
 * Control: Mediante la aplicabilidad Wifi de la Omega2+ o un dispositivo Bluetooth, se podrá tener una interfaz en un computador o dispositivo móvil y poder controlar el robot.  
 
-
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%206.47.53%20PM.jpeg" ></a> 
 
 ## ** Procesamiento.**
 
