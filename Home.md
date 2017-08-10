@@ -56,7 +56,8 @@ La medición de daños se hará usando sensores en las llamadas "zonas vulnerabl
 
 ### Sensor de efecto hall:
 <a href="url"><img src="http://img.directindustry.es/images_di/photo-g/7340-4923359.jpg" align="left" width="60" ></a>
-Las armas tendrían imanes en las puntas, lo que modificaría el campo magnético en los sensores, logrando así una medición del daño al robot
+Las armas tendrían imanes en las puntas, lo que modificaría el campo magnético en los sensores, logrando así una medición del daño al robot  
+
 
 ### Sensor piezoeléctrico 
 
