@@ -44,9 +44,7 @@ Para la visión de robot se utilizaran dos cámaras con el fin de añadir algori
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="200" ></a> 
 El movimiento de los brazos se hará mediante la conversión de energía eléctrica en mecánica, se usaran motores que activen movimientos físicos en los brazos del robot. El ataque será con el movimiento de una espada en dirección frontal, la defensa moverá un escudo cubriendo las "zonas vulnerables" del robot.
-
-
-
+Los golpes directos a las zonas vulnerables afectarán la vida del robot, la cual irá disminuyendo dependiendo de este factor; el ganador será el robot que logra agotar la vida de su oponente
 
 
 
