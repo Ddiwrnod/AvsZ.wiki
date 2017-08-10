@@ -60,4 +60,4 @@ Con cada golpe se generarían leves variaciones de tensión, lo que permitiría 
 
 ## Desplazamiento
 
- 
+<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga impreso en 3D, el cual permite más estabilidad en el desplazamiento y mayor tracción.
