@@ -55,7 +55,7 @@ El sistema para cuantificar los daños se explica a continuación
 La medición de daños se hará usando sensores en las llamadas "zonas vulnerables" y en el escudo, se proponen actualmente 2 opciones de sensores para esta función:
 
 ### Sensor de efecto hall:
-<a href="url"><img src="http://img.directindustry.es/images_di/photo-g/7340-4923359.jpg" align="left" width="60" ></a>
+<a href="url"><img src="http://img.directindustry.es/images_di/photo-g/7340-4923359.jpg" align="left" width="50" ></a>
 Las armas tendrían imanes en las puntas, lo que modificaría el campo magnético en los sensores, logrando así una medición del daño al robot  
 
 
