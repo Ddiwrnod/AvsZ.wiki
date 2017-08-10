@@ -25,7 +25,7 @@ imagen de la visión de la máquina propia y una proyección de los movimientos 
 llegar a apagarse.
 * Control: Mediante la aplicabilidad Wifi de la Omega2+ o un dispositivo Bluetooth, se podrá tener una interfaz en un computador o dispositivo móvil con la cual se controle el robot.  
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%206.47.53%20PM.jpeg" ></a> 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%206.47.53%20PM.jpeg" width="500" ></a> 
 
 
 ##  Procesamiento.
@@ -60,4 +60,4 @@ Con cada golpe se generarían leves variaciones de tensión, lo que permitiría 
 
 ## Desplazamiento
 
-<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" width="100" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga impreso en 3D, el cual permite mayor tracción y estabilidad.
+<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" width="400" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga impreso en 3D, el cual permite mayor tracción y estabilidad.
