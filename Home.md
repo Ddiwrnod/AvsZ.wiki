@@ -42,7 +42,7 @@ Para la visión de robot se utilizaran dos cámaras con el fin de añadir algori
 
 ## Sistema de ataque y defensa
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="400" ></a> 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="200" ></a> 
 El movimiento de los brazos se hará mediante la conversión de energía eléctrica en mecánica, se usaran motores que activen movimientos físicos en los brazos del robot
 
 
