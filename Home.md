@@ -10,7 +10,7 @@ Dos robots teleoperados combaten con sus armas entre sí en un recinto cerrado l
 
 Cada robot será operado por medio de un control remoto, además, se podrá tener acceso en vivo de lo que este está viendo mediante cámaras ubicadas estratégicamente. De igual forma, las cámaras permitirán ver las zonas débiles del robot contrincante y la vida que queda en el robot propio. Cada uno contará con un sistema de protección y un sistema de ataque, y se desplazará por el recinto mediante un sistema de orugas o Tri-track. 
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-2.jpg" width="700" ></a>
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-2.jpg" width="500" ></a>
 
 ## Esquema general del Robot.
 
@@ -60,4 +60,4 @@ Con cada golpe se generarían leves variaciones de tensión, lo que permitiría 
 
 ## Desplazamiento
 
-<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga impreso en 3D, el cual permite más estabilidad en el desplazamiento y mayor tracción.
+<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" width="100" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga impreso en 3D, el cual permite mayor tracción y estabilidad.
