@@ -4,13 +4,11 @@ Welcome to the AvsZ wiki!
 
 # Robots luchadores
 
-Dos robots teleoperados combaten con sus armas entre sí en un recinto cerrado luchando por ser el robot más fuerte y rápido. La pericia de sus jugadores, su rapidez mental y sus estrategias serán claves para decidir quien será el vencedor.
+Dos robots teleoperados combaten con sus armas entre sí en un recinto cerrado luchando por descubrir cuál robot es el más fuerte y rápido. La pericia de sus jugadores, su rapidez mental y sus estrategias serán claves para decidir quien será el vencedor.
 
 ## Operación de los robots
 
-Los robots serán operados con un control remoto, y se podrá tener acceso en vivo de lo que está viendo nuestro robot, mediante sus camaras se podrá ver las zonas débiles del robot contrincante y la vida que 
-queda en el robot propio, contará con un sistema de protección y un sistema de ataque, y se moverá mediante 
-un sistema de orugas o Tri-track. 
+Cada robot será operado por medio de un control remoto, además, se podrá tener acceso en vivo de lo que este está viendo mediante cámaras ubicadas estratégicamente. De igual forma, las cámaras permitirán ver las zonas débiles del robot contrincante y la vida que queda en el robot propio. Cada uno contará con un sistema de protección y un sistema de ataque, y se desplazará por el recinto mediante un sistema de orugas o Tri-track. 
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-2.jpg" width="700" ></a>
 
@@ -18,15 +16,17 @@ un sistema de orugas o Tri-track.
 
 Las principales partes con las que contará el robot serán:
 
-* Procesamiento: Las piezas del proyecto se unirán gracias a la Omega2+.  
-* Visión de robot: Será controlado por dos camaras o por una cámara y un sensor infrarrojo, por medio de ellas se obtendrá una visión de la máquina.
-* Ataque y defensa: Se controlará por medio de dos brazos mecánicos.
-* Movimientos: Mediante un sistema de orugas se podrá mover el robot.
-* Zonas debiles: Mediante golpes o detecciones en sensores piezo-eléctricos, el robot perderá vida, hasta 
+* Sistema de procesamiento: Las piezas del proyecto se controlarán por medio de la tarjeta Omega2+.  
+* Visión de robot: Será controlado por una o dos cámaras y un sensor infrarrojo, a partir de los cuales se obtendrá una 
+imagen de la visión de la máquina propia y una proyección de los movimientos del oponente.
+* Ataque y defensa: Se controlará por medio de dos brazos mecánicos, el movimiento se realizará por medio de servo-motores.
+* Desplazamiento: El robot transitará en la zona de combate mediante un sistema de orugas.
+* Conteo de vidas: Mediante golpes o detecciones en sensores piezo-eléctricos, el robot perderá vida, hasta 
 llegar a apagarse.
-* Control: Mediante la aplicabilidad Wifi de la Omega2+ o un dispositivo Bluetooth, se podrá tener una interfaz en un computador o dispositivo móvil y poder controlar el robot.  
+* Control: Mediante la aplicabilidad Wifi de la Omega2+ o un dispositivo Bluetooth, se podrá tener una interfaz en un computador o dispositivo móvil con la cual se controle el robot.  
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/WhatsApp%20Image%202017-08-09%20at%206.47.53%20PM.jpeg" ></a> 
+
 
 ##  Procesamiento.
 
