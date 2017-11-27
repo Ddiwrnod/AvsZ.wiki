@@ -48,4 +48,3 @@ Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga, el cua
 A partir de la Omega2+, se controlan los motores de desplazamiento y los brazos mecánicos del robot, empleando PWM (Con distinto ciclo útil) y comunicación serial, y se hace la recepción de ordenes por parte del mando. Utilizando el sistema embebido ChibiOS se realiza la implementación de los actuadores requeridos para el funcionamiento del robot.
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/Flujo.png)
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/diagrama.png)
