@@ -6,6 +6,8 @@ Welcome to the AvsZ wiki!Welcome to the AvsZ wiki!
 
 Un robots teleoperado combate con sus contrincantes en un recinto cerrado luchando por descubrir cuál robot es el más fuerte y rápido. La pericia de sus jugadores, su rapidez mental y sus estrategias serán claves para decidir quien será el vencedor.
 
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/encabezado.png)
+
 ## Operación de los robots
 
 Cada robot, está diseñado para ser operado por medio de un control remoto, por medio de conexión Bluetooth, empleando la aplicación para Android "Arduino Bluetooth RC Car". Además de un sistema de protección (Escudo en el frente) y un sistema de ataque (Armas en los brazos), y se desplazará por el recinto mediante un sistema de orugas o Tri-track. La alimentación se realiza por medio de una batería recargable de 12 voltios.
