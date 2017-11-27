@@ -20,17 +20,13 @@ Las principales partes con las que contará el robot serán:
 * Conteo de vidas: Mediante golpes o detecciones en sensores piezo-eléctricos, el robot perderá vida, hasta llegar a apagarse.
 * Control: Mediante un dispositivo Bluetooth, se tiene una interfaz a dispositivo móvil con la cual se controla el robot.  
 
-<a href="url"><img src=https://github.com/Ddiwrnod/AvsZ/blob/master/Montaje.jpeg" align="left" width="500" ></a> 
-
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/Montaje.jpeg)
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/control.png)
 
 ## Sistema de ataque y defensa
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="300" ></a> 
 El movimiento de los brazos se hará mediante la conversión de energía eléctrica en mecánica, se usaran motores que activen movimientos físicos en los brazos del robot. El ataque será con el movimiento de una espada en dirección frontal, la defensa, por su parte consiste en un escudo frontal que cubre las "zonas vulnerables" del robot.
-//Los golpes directos a las zonas vulnerables afectarán la vida del robot, la cual irá disminuyendo dependiendo de este factor; el ganador será el robot que logre agotar la vida de su oponente.  
-
-El sistema para cuantificar los daños se hará usando sensores en las llamadas "zonas vulnerables" y en el escudo, para esto se proponen 2 opciones de sensores:
-
 
 ## Desplazamiento
 
