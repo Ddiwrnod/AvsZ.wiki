@@ -34,7 +34,7 @@ Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga, el cua
 
 ##  Funcionamiento
 
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/Funcion.png)
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/Funcionando.mp4)
 
 ##  Procesamiento.
 
