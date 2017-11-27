@@ -10,7 +10,6 @@ Dos robots teleoperados combaten con sus armas entre sí en un recinto cerrado l
 
 Cada robot, está diseñado para ser operado por medio de un control remoto, por medio de conexión Bluetooth, empleando la aplicación para Android "Arduino Bluetooth RC Car". Además de un sistema de protección (Escudo en el frente) y un sistema de ataque (Armas en los brazos), y se desplazará por el recinto mediante un sistema de orugas o Tri-track. 
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Funcion.png" width="200" ></a>
 ## Esquema general del Robot.
 
 Las principales partes con las que contará el robot serán:
@@ -22,7 +21,9 @@ Las principales partes con las que contará el robot serán:
 * Control: Mediante un dispositivo Bluetooth, se tiene una interfaz a dispositivo móvil con la cual se controla el robot.  
 
 <a href="url"><img src=https://github.com/Ddiwrnod/AvsZ/blob/master/Montaje.jpeg" align="left" width="500" ></a> 
-<a href="url"><img src=https://github.com/Ddiwrnod/AvsZ/blob/master/control_logo.png" align="rigth" width="500" ></a> 
+
+
+<a href="url"><img src=https://github.com/Ddiwrnod/AvsZ/blob/master/control.png"  width="500" ></a> 
 
 
 
@@ -40,6 +41,8 @@ El sistema para cuantificar los daños se hará usando sensores en las llamadas 
 <a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga, el cual permite mayor tracción y estabilidad.
 
 ##  Funcionamiento
+
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/Funcion.png)
 
 ##  Procesamiento.
 
