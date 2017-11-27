@@ -63,4 +63,7 @@ A partir de la Omega2+, se controlan los motores de desplazamiento y los brazos 
 * Modulo Bluetooth HC-06
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/bloqueBlue.png)
+
+***
+
 Diagrama de bloques interno del HC-06
