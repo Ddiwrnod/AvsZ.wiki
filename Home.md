@@ -1,4 +1,4 @@
-Welcome to the AvsZ wiki!
+Welcome to the AvsZ wiki!Welcome to the AvsZ wiki!
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-1.jpg" width="400" ></a> 
 
@@ -60,3 +60,7 @@ A partir de la Omega2+, se controlan los motores de desplazamiento y los brazos 
 ## Driver Serial
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/serial.png)
 
+* Modulo Bluetooth HC-06
+
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/bloqueBlue.png)
+Diagrama de bloques interno del HC-06
