@@ -43,7 +43,9 @@ El movimiento de los brazos se hará mediante la conversión de energía eléctr
 
 Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga, el cual permite mayor tracción y estabilidad.
 
-#  Funcionamiento - [Video](https://youtu.be/KpjPSAowV44)
+#  Funcionamiento  
+* [Vídeo Final](https://youtu.be/39Gpva9QAyQ)
+* [Vídeo prueba](https://youtu.be/KpjPSAowV44)
 
 ##  Procesamiento.
 
