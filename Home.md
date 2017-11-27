@@ -23,10 +23,6 @@ Las principales partes con las que contará el robot serán:
 <a href="url"><img src=https://github.com/Ddiwrnod/AvsZ/blob/master/Montaje.jpeg" align="left" width="500" ></a> 
 
 
-<a href="url"><img src=https://github.com/Ddiwrnod/AvsZ/blob/master/control.png"  width="500" ></a> 
-
-
-
 ## Sistema de ataque y defensa
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="300" ></a> 
@@ -38,7 +34,7 @@ El sistema para cuantificar los daños se hará usando sensores en las llamadas 
 
 ## Desplazamiento
 
-<a href="url"><img src= "https://cdn.thingiverse.com/renders/f0/68/a4/ff/13/05c1d66e4662581166093fdaceb88f4e_preview_card.jpg" align="left" ></a> Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga, el cual permite mayor tracción y estabilidad.
+Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga, el cual permite mayor tracción y estabilidad.
 
 ##  Funcionamiento
 
