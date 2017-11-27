@@ -53,6 +53,7 @@ A partir de la Omega2+, se controlan los motores de desplazamiento y los brazos 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwm.png)
 
 * Motores de desplazamiento
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmMotor.jpg)
 * Servo Motores
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmServo.png)
 
