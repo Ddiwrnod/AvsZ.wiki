@@ -23,6 +23,16 @@ Las principales partes con las que contará el robot serán:
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/Montaje.jpeg)
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/control.png)
 
+## Manual del controlador
+
+Para controlar el sistema es necesario descargar la aplicación para sistemas Android "Arduino Bluetooth RC Car".
+Una vez encendido el robot, es necesario conectarse al mismo por medio de Bluetooth, para esto, en el menú de configuraciones se escoge la opción "Connect to car" y se elije el dispositivo "HC-06", si la conexión se realizó correctamente el indicador de conexión aparecerá en color verde, en el caso contrario, será rojo.
+* Para desplazar el robot, se pueden utilizar los comandos de desplazamiento frontal o lateral y combinaciones, la velocidad de desplazamiento se varía en la barra de control de velocidad.
+* Para atacar, se utilizan los botones indicados.
+
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/Menu.png)
+
+
 ## Sistema de ataque y defensa
 
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="300" ></a> 
