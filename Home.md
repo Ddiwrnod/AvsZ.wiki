@@ -14,7 +14,7 @@ Cada robot, está diseñado para ser operado por medio de un control remoto, por
 
 Las principales partes con las que contará el robot serán:
 
-* Sistema de procesamiento: Las piezas del proyecto se controlarán por medio de la tarjeta Omega2+.  
+* Sistema de procesamiento: Las piezas del proyecto se controlarán por medio de la tarjeta Omega2+ y el ST32.  
 * Ataque y defensa: Se controlará por medio de dos brazos mecánicos, el movimiento se realizará por medio de servo-motores.
 * Desplazamiento: El robot se desplaza en la zona de combate mediante un sistema de orugas.
 * Control: Mediante un dispositivo Bluetooth, se tiene una interfaz a dispositivo móvil con la cual se controla el robot.  
