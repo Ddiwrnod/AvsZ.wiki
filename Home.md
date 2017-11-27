@@ -17,7 +17,6 @@ Las principales partes con las que contará el robot serán:
 * Sistema de procesamiento: Las piezas del proyecto se controlarán por medio de la tarjeta Omega2+.  
 * Ataque y defensa: Se controlará por medio de dos brazos mecánicos, el movimiento se realizará por medio de servo-motores.
 * Desplazamiento: El robot se desplaza en la zona de combate mediante un sistema de orugas.
-* Conteo de vidas: Mediante golpes o detecciones en sensores piezo-eléctricos, el robot perderá vida, hasta llegar a apagarse.
 * Control: Mediante un dispositivo Bluetooth, se tiene una interfaz a dispositivo móvil con la cual se controla el robot.  
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/Montaje.jpeg)
