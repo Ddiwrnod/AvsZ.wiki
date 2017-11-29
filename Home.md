@@ -53,6 +53,10 @@ A partir de la Omega2+, se controlan los motores de desplazamiento y los brazos 
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/Flujo.png)
 
+* Modulo Bluetooth HC-06
+Es un transceptor inalámbrico, de bajo costo y bajo consumo de energía, que únicamente puede ser operado en modo esclavo. Se comunica con el lm32 por medio de UART.
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/bloqueBlue.png <width="400">)
+
 ## Driver PWM
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwm.png)
 
