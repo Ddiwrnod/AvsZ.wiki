@@ -117,7 +117,7 @@ endif
 Se habilitan los subsistemas correspondientes al USART2, USART3 además de los TIM1 y TIM3 para el control tanto de los servomotores como de los motores de desplazamiento.
 
 ***
-<tag>
+```java
 // SERIAL driver system settings.
  
 define STM32_SERIAL_USE_USART1             FALSE
@@ -131,7 +131,7 @@ define STM32_PWM_USE_TIM1                  TRUE       //SERVO MOTORES
 define STM32_PWM_USE_TIM2                  FALSE
 define STM32_PWM_USE_TIM3                  TRUE       //MOTORES
 </tag>
-
+```
 ***
 
 ### main.c
