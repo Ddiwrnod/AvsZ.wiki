@@ -210,11 +210,149 @@ Se activan los drivers del PWMD3 y del PWMD1 con la estructura de configuración
   palSetPad(GPIOA, 8);        // PMM1-Servo --> PA8: SERV_1
   palSetPad(GPIOA, 9);        // PWM2-Servo --> PA9: SERV_2
 
-palSetPadMode(GPIOA, 6, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
+  palSetPadMode(GPIOA, 6, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
   palSetPadMode(GPIOA, 7, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
   palSetPadMode(GPIOA, 8, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
   palSetPadMode(GPIOA, 9, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
   chThdSleepMilliseconds(2);
 
+```
 
+Finalmente, se especifica el switch case a partir del valor recibido por medio del serial almacenado en la variable n, en cada caso, se indica la función necesaria para habilitar o configurar el PWM como se desea.
+
+```java
+while (true) {
+
+    n = sdGet(&SD2);
+    sdPut(&SD2, n); 
+
+    chprintf((BaseChannel *)&SD3, "\r\n");
+    chprintf((BaseChannel *)&SD3, "Boton presionado: %u\r\n", n);
+    chThdSleepMilliseconds(2);
+
+  switch(n) {
+   //Adelante
+   case 70  :
+        pwmEnableChannel(&PWMD3, 0, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(1);
+        pwmEnableChannel(&PWMD3, 1, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(1);
+      break; 
+   //Izquierda
+   case 76  :
+        pwmEnableChannel(&PWMD3, 0, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(5);
+      break; 
+   //Atras
+   case 66  :
+        pwmEnableChannel(&PWMD3, 0, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(5);
+        pwmEnableChannel(&PWMD3, 1, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(5);
+      break; 
+   //Derecha
+   case 82  :
+        pwmEnableChannel(&PWMD3, 1, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(5);
+      break; 
+   //Adelante - Izquierda
+   case 71  :
+        pwmEnableChannel(&PWMD3, 0, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(5);
+      break; 
+   //Adelante - Derecha
+   case 73  :
+        pwmEnableChannel(&PWMD3, 1, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(5);
+      break; 
+   //Atras - Izquierda
+   case 72  :
+        pwmEnableChannel(&PWMD3, 0, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(5);
+      break; 
+   //Atras - Derecha
+   case 74  :
+        pwmEnableChannel(&PWMD3, 1, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 5000));
+        chThdSleepMilliseconds(5);
+      break; 
+   
+   
+   //Control cambio de velocidad   
+   case 48  :
+        pwmChangePeriod(&PWMD3, 10000);
+        chThdSleepMilliseconds(5);
+      break; 
+   case 49  :
+        pwmChangePeriod(&PWMD3, 9000);
+        chThdSleepMilliseconds(5);
+      break;
+   case 50  :
+        pwmChangePeriod(&PWMD3, 8000);
+        chThdSleepMilliseconds(5);
+      break;	
+   case 51  :
+        pwmChangePeriod(&PWMD3, 7000);
+        chThdSleepMilliseconds(5);
+      break;
+   case 52  :
+        pwmChangePeriod(&PWMD3, 6000);
+        chThdSleepMilliseconds(5);
+   case 53  :
+        pwmChangePeriod(&PWMD3, 5500);
+        chThdSleepMilliseconds(5);
+      break;
+   case 54  :
+        pwmChangePeriod(&PWMD3, 5000);
+        chThdSleepMilliseconds(5);
+   case 55  :
+        pwmChangePeriod(&PWMD3, 4500);
+        chThdSleepMilliseconds(5);
+      break;
+   case 56  :
+        pwmChangePeriod(&PWMD3, 4000);
+        chThdSleepMilliseconds(5);
+   case 57  :
+        pwmChangePeriod(&PWMD3, 3500);
+        chThdSleepMilliseconds(5);
+      break;
+   case 113  :
+        pwmChangePeriod(&PWMD3, 1000);
+        chThdSleepMilliseconds(5);
+   //STOP
+   case 83  :
+        pwmEnableChannel(&PWMD3, 0, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 0));
+        pwmEnableChannel(&PWMD3, 1, PWM_PERCENTAGE_TO_WIDTH(&PWMD3, 0));
+        chThdSleepMilliseconds(1);
+
+   // Control Servos 
+  
+    case 87  :
+        pwmEnableChannel(&PWMD1, 0, 1000);
+        chThdSleepMilliseconds(5);
+      break; 
+
+    case 119  :
+        pwmEnableChannel(&PWMD1, 0, 2000);
+        chThdSleepMilliseconds(5);
+      break;
+
+    case 85  :
+        pwmEnableChannel(&PWMD1, 1, 1000);
+        chThdSleepMilliseconds(5);
+      break; 
+
+    case 117 :
+        pwmEnableChannel(&PWMD1, 1, 2000);
+        chThdSleepMilliseconds(5);
+      break; 
+
+    default : 
+    chprintf((BaseChannel *)&SD3, "\r\n" );
+    chprintf((BaseChannel *)&SD3, "Tecla no valida \r\n");
+      break;
+   }
+ 
+  }
+  return 0;
+}
 ```
