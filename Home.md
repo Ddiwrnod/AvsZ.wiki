@@ -89,7 +89,7 @@ Inicialmente de revisa que los drivers para los periféricos a utilizar estén h
 En el archivo halconf.h los drivers para los periféricos PAL, PWM, SERIAL deben estar habilitados.
 
 ***
-´´´java
+```java
 //@brief   Enables the PAL subsystem.
 
 if !defined(HAL_USE_PAL) || defined(__DOXYGEN__)
@@ -107,7 +107,7 @@ endif
 if !defined(HAL_USE_SERIAL) || defined(__DOXYGEN__)
 define HAL_USE_SERIAL              TRUE	
 endif
-´´´
+```
 
 
 ***
