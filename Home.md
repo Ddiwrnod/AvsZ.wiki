@@ -36,7 +36,7 @@ Una vez encendido el robot, es necesario conectarse al mismo por medio de Blueto
 
 ## Sistema de ataque y defensa
 
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Img.JPG" align="left" width="300" ></a> 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/led.jpeg" align="left" width="300" ></a> 
 El movimiento de los brazos se hará mediante la conversión de energía eléctrica en mecánica, se usaran motores que activen movimientos físicos en los brazos del robot. El ataque será con el movimiento de una espada en dirección frontal, la defensa, por su parte consiste en un escudo frontal que cubre las "zonas vulnerables" del robot.
 
 ## Desplazamiento
@@ -53,25 +53,26 @@ A partir de la Omega2+, se controlan los motores de desplazamiento y los brazos 
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/Flujo.png)
 
-* Modulo Bluetooth HC-06
-Es un transceptor inalámbrico, de bajo costo y bajo consumo de energía, que únicamente puede ser operado en modo esclavo. Se comunica con el lm32 por medio de UART.
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/bloqueBlue.png <width="400">)
+### Driver Serial
 
-## Driver PWM
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwm.png)
+* **Modulo Bluetooth HC-06:**  Es un transceptor inalámbrico, de bajo costo y bajo consumo de energía, que únicamente puede ser operado en modo esclavo. Se comunica con el lm32 por medio de UART.
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/bloqueBlue.png" width="400" ></a>
 
-* Motores de desplazamiento
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmMotor.jpg)
-* Servo Motores
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmServo.png)
-
-## Driver Serial
+Para implementar la comunicación con el módulo bluetooth descrito, se activó la librería de comunicación Serial, cuyo diagrama de estados se presenta a continuación.
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/serial.png)
 
-* Modulo Bluetooth HC-06
 
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/bloqueBlue.png)
+### Driver PWM
+Para controlar tanto los motores de desplazamiento como los servomotores de los brazos, es necesario utilizar la librería PWM, la cual permite definir tanto el ciclo útil como la frecuencia de las señales enviadas a cada motor.
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwm.png)
 
-***
+Debido a las especificaciones técnicas de funcionamiento de los motores, es necesario implementar dos PWM con configuraciones diferentes.
+* **Motores de desplazamiento:** En este caso es necesario mantener una frecuencia de ciclo de reloj de 10KHz y un periodo inicial de 10ms, que corresponderá con el máximo periodo alcanzable y que puede variar según la velocidad a la que se desee se desplace el robot. La siguiente imagen presenta un ejemplo de cómo el ciclo útil del PWM enviado se relaciona con la velocidad del motor.
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmMotor.jpg)
+* **Servo Motores: ** Ahora bien, los servomotores empleados tienen una especificación precisa para su funcionamiento, por lo cual se necesita una frecuencia de ciclo de reloj de 10MHz y un periodo de 20ms. Para controlar la posición se debe especificar el ciclo útil del servo de tal forma que: un ciclo útil entre 0.5 y 1ms corresponde a 0°, un ciclo útil entre 1 y 2ms corresponde a 90° y finalmente un ciclo útil entre 2 y 2.5ms corresponde a 180°.
 
-Diagrama de bloques interno del HC-06
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmServo.png)
+
+## Diagrama de flujo del sistema
+
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/Embebidos.png)
