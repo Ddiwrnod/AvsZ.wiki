@@ -194,3 +194,27 @@ int main(void) {
   sdStart(&SD2, NULL);     // USART2 --> PA2(TX), PA3(RX) : SEN 3 and SEN 4, Bluetooth.
 
 ```
+Se activan los drivers del PWMD3 y del PWMD1 con la estructura de configuración iniciada previamente y se configuran los pines GPIOA6, GPIOA7, GPIOA8 y GPIOA9 como output para PWM. Además se inicializa la variable de control n.
+
+```java
+  uint8_t n;                  // Variable de control PWM.
+  pwmStart(&PWMD1, &pwmcfg2);
+  pwmStart(&PWMD3, &pwmcfg);
+
+  pwmEnablePeriodicNotification(&PWMD1);
+  pwmEnablePeriodicNotification(&PWMD3);
+
+//  PWM Control
+  palSetPad(GPIOA, 6);	      // PWM1 --> PA6: SEN7
+  palSetPad(GPIOA, 7);        // PWM2 --> PA7: SEN8
+  palSetPad(GPIOA, 8);        // PMM1-Servo --> PA8: SERV_1
+  palSetPad(GPIOA, 9);        // PWM2-Servo --> PA9: SERV_2
+
+palSetPadMode(GPIOA, 6, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
+  palSetPadMode(GPIOA, 7, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
+  palSetPadMode(GPIOA, 8, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
+  palSetPadMode(GPIOA, 9, PAL_MODE_STM32_ALTERNATE_PUSHPULL);
+  chThdSleepMilliseconds(2);
+
+
+```
