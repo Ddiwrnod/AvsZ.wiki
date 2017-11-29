@@ -90,23 +90,23 @@ En el archivo halconf.h los drivers para los periféricos PAL, PWM, SERIAL deben
 
 ***
 
-//@brief   Enables the PAL subsystem.
+`//@brief   Enables the PAL subsystem.`
 
-if !defined(HAL_USE_PAL) || defined(__DOXYGEN__)
-define HAL_USE_PAL                 TRUE
-endif
+`if !defined(HAL_USE_PAL) || defined(__DOXYGEN__)`
+`define HAL_USE_PAL                 TRUE`
+`endif`
 
- //@brief   Enables the PWM subsystem.
+ `//@brief   Enables the PWM subsystem.`
  
-if !defined(HAL_USE_PWM) || defined(__DOXYGEN__)
-define HAL_USE_PWM                 TRUE 	
-endif
+`if !defined(HAL_USE_PWM) || defined(__DOXYGEN__)`
+`define HAL_USE_PWM                 TRUE 	`
+`endif`
 
-//@brief   Enables the SERIAL subsystem.
+`//@brief   Enables the SERIAL subsystem.`
  
-if !defined(HAL_USE_SERIAL) || defined(__DOXYGEN__)
-define HAL_USE_SERIAL              TRUE	
-endif
+`if !defined(HAL_USE_SERIAL) || defined(__DOXYGEN__)`
+`define HAL_USE_SERIAL              TRUE	`
+`endif`
 
 ***
 
