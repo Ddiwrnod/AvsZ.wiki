@@ -88,16 +88,52 @@ Debido a las especificaciones técnicas de funcionamiento de los motores, es nec
 Inicialmente de revisa que los drivers para los periféricos a utilizar estén habilitados al igual que sus subsistemas.
 En el archivo halconf.h los drivers para los periféricos PAL, PWM, SERIAL deben estar habilitados.
 
-`/**`
- `* @brief   Enables the PAL subsystem.`
- `*/`
-`#if !defined(HAL_USE_PAL) || defined(__DOXYGEN__)`
-`#define HAL_USE_PAL                 TRUE`
-`#endif`
+***
 
+/**
+ * @brief   Enables the PAL subsystem.
+ */
+#if !defined(HAL_USE_PAL) || defined(__DOXYGEN__)
+#define HAL_USE_PAL                 TRUE
+#endif
+
+/**
+ * @brief   Enables the PWM subsystem.
+ */
+#if !defined(HAL_USE_PWM) || defined(__DOXYGEN__)
+#define HAL_USE_PWM                 TRUE 	
+#endif
+
+/**
+ * @brief   Enables the SERIAL subsystem.
+ */
+#if !defined(HAL_USE_SERIAL) || defined(__DOXYGEN__)
+#define HAL_USE_SERIAL              TRUE	
+#endif
+
+***
 
 
 ### mcuconf.h
+Se habilitan los subsistemas correspondientes al USART2, USART3 además de los TIM1 y TIM3 para el control tanto de los servomotores como de los motores de desplazamiento.
+
+***
+
+/*
+ * SERIAL driver system settings.
+ */
+#define STM32_SERIAL_USE_USART1             FALSE
+#define STM32_SERIAL_USE_USART2             TRUE			
+#define STM32_SERIAL_USE_USART3             TRUE
+/*
+ * PWM driver system settings.
+ */
+#define STM32_PWM_USE_ADVANCED              FALSE
+#define STM32_PWM_USE_TIM1                  TRUE       //SERVO MOTORES
+#define STM32_PWM_USE_TIM2                  FALSE
+#define STM32_PWM_USE_TIM3                  TRUE       //MOTORES
+
+***
 
 ### main.c
 
