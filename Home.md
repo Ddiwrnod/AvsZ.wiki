@@ -53,9 +53,10 @@ A partir de la Omega2+, se controlan los motores de desplazamiento y los brazos 
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/Flujo.png)
 
+
 ### Driver Serial
 
-* **Modulo Bluetooth HC-06:**  Es un transceptor inalámbrico, de bajo costo y bajo consumo de energía, que únicamente puede ser operado en modo esclavo. Se comunica con el lm32 por medio de UART.
+* **Modulo Bluetooth HC-06:**  Es un transceptor inalámbrico, de bajo costo y bajo consumo de energía, que únicamente puede ser operado en modo esclavo. Se comunica con el STM32 por medio de UART.
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/bloqueBlue.png" width="400" ></a>
 
 Para implementar la comunicación con el módulo bluetooth descrito, se activó la librería de comunicación Serial, cuyo diagrama de estados se presenta a continuación.
