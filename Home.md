@@ -52,11 +52,12 @@ Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga, el cua
 A partir de la Omega2+, se controlan los motores de desplazamiento y los brazos mecánicos del robot, empleando PWM (Con distinto ciclo útil) y comunicación serial, y se hace la recepción de ordenes por parte del mando. Utilizando el sistema embebido ChibiOS y el STM32 se realiza la implementación de los actuadores requeridos para el funcionamiento del robot.
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/Flujo.png)
-<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/EmbebidosBloques.png" width="400" ></a> 
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/EmbebidosBloques.png" width="500" ></a> 
 
 ### Driver Serial
 
 * **Modulo Bluetooth HC-06:**  Es un transceptor inalámbrico, de bajo costo y bajo consumo de energía, que únicamente puede ser operado en modo esclavo. Se comunica con el STM32 por medio de UART.
+
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/bloqueBlue.png" width="400" ></a>
 
 Para implementar la comunicación con el módulo bluetooth descrito, se activó la librería de comunicación Serial, cuyo diagrama de estados se presenta a continuación.
@@ -73,7 +74,7 @@ Debido a las especificaciones técnicas de funcionamiento de los motores, es nec
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmMotor.jpg) 
 
-* **Servo Motores: ** Ahora bien, los servomotores empleados tienen una especificación precisa para su funcionamiento, por lo cual se necesita una frecuencia de ciclo de reloj de 10MHz y un periodo de 20ms. Para controlar la posición se debe especificar el ciclo útil del servo de tal forma que: un ciclo útil entre 0.5 y 1ms corresponde a 0°, un ciclo útil entre 1 y 2ms corresponde a 90° y finalmente un ciclo útil entre 2 y 2.5ms corresponde a 180°.
+* **Servo Motores:** Ahora bien, los servomotores empleados tienen una especificación precisa para su funcionamiento, por lo cual se necesita una frecuencia de ciclo de reloj de 10MHz y un periodo de 20ms. Para controlar la posición se debe especificar el ciclo útil del servo de tal forma que: un ciclo útil entre 0.5 y 1ms corresponde a 0°, un ciclo útil entre 1 y 2ms corresponde a 90° y finalmente un ciclo útil entre 2 y 2.5ms corresponde a 180°.
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmServo.png)
 
