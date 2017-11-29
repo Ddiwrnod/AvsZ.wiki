@@ -130,9 +130,67 @@ define STM32_PWM_USE_ADVANCED              FALSE
 define STM32_PWM_USE_TIM1                  TRUE       //SERVO MOTORES
 define STM32_PWM_USE_TIM2                  FALSE
 define STM32_PWM_USE_TIM3                  TRUE       //MOTORES
-</tag>
 ```
 ***
 
 ### main.c
+El archivo main.c tiene todo el programa a ejecutarse, como se presentó en el diagrama de flujo anterior. Inicialmente se incluyen todos los headers necesarios.
+```java
+#include "ch.h"
+#include "hal.h"
+#include "ch_test.h"
+```
 
+Se realiza la configuración de los PWM ha utilizar, con las especificaciones de frecuencia de ciclo de reloj y periodo que se mencionaron previamente.
+
+```java
+static PWMConfig pwmcfg = {
+  10000,                                    /* 10kHz PWM clock frequency.   */
+  10000,                                    /* Initial PWM period 10ms.       */
+  NULL,
+  {
+   {PWM_OUTPUT_ACTIVE_HIGH, NULL},
+   {PWM_OUTPUT_ACTIVE_HIGH, NULL},
+   {PWM_OUTPUT_DISABLED, NULL},
+   {PWM_OUTPUT_DISABLED, NULL}
+  },
+  0,
+  0,
+#if STM32_PWM_USE_ADVANCED
+  0
+#endif
+};
+
+
+// PWM-SERVOS configuration function.
+static PWMConfig pwmcfg2 = {
+  1000000,                                    /* 1MHz PWM clock frequency.   */
+  20000,                                      /* Initial PWM period 20mS.     */
+  NULL,
+  {
+   {PWM_OUTPUT_ACTIVE_HIGH, NULL},
+   {PWM_OUTPUT_ACTIVE_HIGH, NULL},
+   {PWM_OUTPUT_DISABLED, NULL},
+   {PWM_OUTPUT_DISABLED, NULL}
+  },
+  0,
+  0,
+#if STM32_PWM_USE_ADVANCED
+  0
+#endif
+};
+```
+
+Se inicia la estructura principal del programa y se hace el llamado a las funciones que inicializan el HAL, el OS, los puertos seriales y la configuración del board.
+
+```java
+int main(void) {
+
+  halInit();
+  chSysInit();
+  boardInit();
+
+  sdStart(&SD3, NULL);     // USART1 --> PA9(TX), PA10(RX) : Interno
+  sdStart(&SD2, NULL);     // USART2 --> PA2(TX), PA3(RX) : SEN 3 and SEN 4, Bluetooth.
+
+```
