@@ -1,8 +1,8 @@
-Welcome to the AvsZ wiki!Welcome to the AvsZ wiki!
-
+Welcome to the AvsZ wiki!
 <a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/Sin%20t%C3%ADtulo-1.jpg" width="400" ></a> 
 
 # Robots luchadores
+
 
 Un robots teleoperado combate con sus contrincantes en un recinto cerrado luchando por descubrir cuál robot es el más fuerte y rápido. La pericia de sus jugadores, su rapidez mental y sus estrategias serán claves para decidir quien será el vencedor.
 
