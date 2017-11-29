@@ -52,8 +52,7 @@ Para el desplazamiento se contará con un mecanismo de Tri-Track u oruga, el cua
 A partir de la Omega2+, se controlan los motores de desplazamiento y los brazos mecánicos del robot, empleando PWM (Con distinto ciclo útil) y comunicación serial, y se hace la recepción de ordenes por parte del mando. Utilizando el sistema embebido ChibiOS y el STM32 se realiza la implementación de los actuadores requeridos para el funcionamiento del robot.
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/Flujo.png)
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/EmbebidosBloques.png)
-
+<a href="url"><img src="https://github.com/Ddiwrnod/AvsZ/blob/master/EmbebidosBloques.png" width="400" ></a> 
 
 ### Driver Serial
 
@@ -66,11 +65,14 @@ Para implementar la comunicación con el módulo bluetooth descrito, se activó 
 
 ### Driver PWM
 Para controlar tanto los motores de desplazamiento como los servomotores de los brazos, es necesario utilizar la librería PWM, la cual permite definir tanto el ciclo útil como la frecuencia de las señales enviadas a cada motor.
+
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwm.png)
 
 Debido a las especificaciones técnicas de funcionamiento de los motores, es necesario implementar dos PWM con configuraciones diferentes.
-* **Motores de desplazamiento:** En este caso es necesario mantener una frecuencia de ciclo de reloj de 10KHz y un periodo inicial de 10ms, que corresponderá con el máximo periodo alcanzable y que puede variar según la velocidad a la que se desee se desplace el robot. La siguiente imagen presenta un ejemplo de cómo el ciclo útil del PWM enviado se relaciona con la velocidad del motor.
-![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmMotor.jpg)
+* **Motores de desplazamiento:** En este caso se utilizó el driver LM298 para controlar los dos motores del sistema de desplazamiento. Para mantener el sistema estable se mantiene una frecuencia de ciclo de reloj de 10KHz y un periodo inicial de 10ms, que corresponderá con el máximo periodo alcanzable y que puede variar según la velocidad a la que se desee se desplace el robot. La siguiente imagen presenta un ejemplo de cómo el ciclo útil del PWM enviado se relaciona con la velocidad del motor. 
+
+![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmMotor.jpg) 
+
 * **Servo Motores: ** Ahora bien, los servomotores empleados tienen una especificación precisa para su funcionamiento, por lo cual se necesita una frecuencia de ciclo de reloj de 10MHz y un periodo de 20ms. Para controlar la posición se debe especificar el ciclo útil del servo de tal forma que: un ciclo útil entre 0.5 y 1ms corresponde a 0°, un ciclo útil entre 1 y 2ms corresponde a 90° y finalmente un ciclo útil entre 2 y 2.5ms corresponde a 180°.
 
 ![](https://github.com/Ddiwrnod/AvsZ/blob/master/pwmServo.png)
