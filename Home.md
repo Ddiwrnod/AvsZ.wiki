@@ -87,14 +87,15 @@ Debido a las especificaciones técnicas de funcionamiento de los motores, es nec
 ### halconf.h
 Inicialmente de revisa que los drivers para los periféricos a utilizar estén habilitados al igual que sus subsistemas.
 En el archivo halconf.h los drivers para los periféricos PAL, PWM, SERIAL deben estar habilitados.
+<
+/**
+ * @brief   Enables the PAL subsystem.
+ */
+#if !defined(HAL_USE_PAL) || defined(__DOXYGEN__)
+#define HAL_USE_PAL                 TRUE
+#endif
 
-`> /**`
-`>  * @brief   Enables the PAL subsystem.`
-`>  */`
-`> #if !defined(HAL_USE_PAL) || defined(__DOXYGEN__)`
-`> #define HAL_USE_PAL                 TRUE`
-`> #endif`
-
+>
 
 ### mcuconf.h
 
